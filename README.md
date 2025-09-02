@@ -1,27 +1,29 @@
-# vite-template-redux
+# React 19 + Redux Training Ground
 
-Uses [Vite](https://vitejs.dev/), [Vitest](https://vitest.dev/), and [React Testing Library](https://github.com/testing-library/react-testing-library) to create a modern [React](https://react.dev/) app compatible with [Create React App](https://create-react-app.dev/)
+## Download
 
-```sh
-npx tiged reduxjs/redux-templates/packages/vite-template-redux my-app
+Press the green Code button and click Download ZIP. Unzip the file and open it in your preferred text editor or IDE.
+
+## Install
+
+Run this command in your terminal to install all of the packages.
+
+```
+npm install
 ```
 
-## Goals
+## Start
 
-- Easy migration from Create React App or Vite
-- As beginner friendly as Create React App
-- Optimized performance compared to Create React App
-- Customizable without ejecting
+Run this command in your terminal to start the project.
 
-## Scripts
+```
+npm run dev
+```
 
-- `dev`/`start` - start dev server and open browser
-- `build` - build for production
-- `preview` - locally preview production build
-- `test` - launch test runner
+## Open
 
-## Inspiration
+Open http://localhost:5173/ in your browser.
 
-- [Create React App](https://github.com/facebook/create-react-app/tree/main/packages/cra-template)
-- [Vite](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react)
-- [Vitest](https://github.com/vitest-dev/vitest/tree/main/examples/react-testing-lib)
+## Edit
+
+Start editing [`src/App.tsx`](src/App.tsx).
